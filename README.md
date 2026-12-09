@@ -1,3 +1,5 @@
+> **Moved.** This project now lives in [`hardening-labs/carapace`](https://github.com/Unskilled0ne/hardening-labs/tree/main/carapace) with its full history. This repository is archived.
+
 # carapace
 
 **Container image hardening, proven by scanners that must reject the sloppy image and accept the hardened one.**
